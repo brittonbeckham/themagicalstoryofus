@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Venus Direct Transmission | The Magical Story of Us</title>
-  <meta name="description" content="Venus and Mercury are both direct today, November 13th, the day of the goddess. Book now your Venus Direct Transmission reading with Carolee, $44.">
+  <title>Magdalena Rising &middot; The meeting of Venus and the Magdalene | The Magical Story of Us</title>
+  <meta name="description" content="Friday, December 4th, Venus meets the asteroid Magdalena at zero degrees Scorpio. The Magdalene Priestess Reading is $77, or $44 for women who wear the Venus Robe, from Monday, November 30th, through the Winter Solstice, December 21st.">
   <link rel="canonical" href="https://themagicalstoryofus.com/portal/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="The Magical Story of Us">
   <meta property="og:url" content="https://themagicalstoryofus.com/portal/">
-  <meta property="og:title" content="Venus Direct Transmission | The Magical Story of Us">
-  <meta property="og:description" content="Venus and Mercury are both direct today, November 13th, the day of the goddess. Book now your Venus Direct reading, $44.">
-  <meta property="og:image" content="https://themagicalstoryofus.com/assets/portal/og-portal.jpg">
+  <meta property="og:title" content="Magdalena Rising &middot; The meeting of Venus and the Magdalene | The Magical Story of Us">
+  <meta property="og:description" content="Friday, December 4th, Venus meets the asteroid Magdalena at zero degrees Scorpio. The Magdalene Priestess Reading is $77, or $44 for women who wear the Venus Robe, from Monday, November 30th, through the Winter Solstice, December 21st.">
+  <meta property="og:image" content="https://themagicalstoryofus.com/assets/portal/venus-robe/robe-sisters.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Venus Direct Transmission | The Magical Story of Us">
-  <meta name="twitter:description" content="Venus and Mercury are both direct today, November 13th, the day of the goddess. Book now your Venus Direct reading, $44.">
-  <meta name="twitter:image" content="https://themagicalstoryofus.com/assets/portal/og-portal.jpg">
+  <meta name="twitter:title" content="Magdalena Rising &middot; The meeting of Venus and the Magdalene | The Magical Story of Us">
+  <meta name="twitter:description" content="Friday, December 4th, Venus meets the asteroid Magdalena at zero degrees Scorpio. The Magdalene Priestess Reading is $77, or $44 for women who wear the Venus Robe, from Monday, November 30th, through the Winter Solstice, December 21st.">
+  <meta name="twitter:image" content="https://themagicalstoryofus.com/assets/portal/venus-robe/robe-sisters.jpg">
   <meta name="theme-color" content="#000000">
   <link rel="icon" type="image/png" href="../favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -27,6 +27,10 @@
   <link rel="expect" href="#page-end" blocking="render">
   <script src="../js/transitions.js"></script>
   <style>
+    html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
     .portal .p-story { padding: 8px 0 48px; }
     .portal .p-story-copy { max-width: 680px; margin: 0 auto; }
     .portal .p-words { padding: 32px 0 120px; }
@@ -82,6 +86,600 @@
       .portal .p-words-list { margin-top: 36px; gap: 48px; }
       .portal .p-words-item p { font-size: 18px; }
     }
+    /* ---------- Awakening Transmission preview: image-forward layout ---------- */
+    /* Every photo shows whole: width 100%, height auto, object-fit contain. Nothing is cropped, nothing sits over a photo. */
+    .portal .at-photo { margin: 0; }
+    .portal .at-photo img {
+      display: block;
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.55);
+    }
+    .portal .at-hero { padding: 96px 0 80px; text-align: center; }
+    .portal .at-hero .at-photo { max-width: 460px; margin: 0 auto 56px; }
+    /* Hero portal: the loop's own glow (burgundy centre to indigo) continues into the page, so there is no square edge.
+       The mask only fades the plain gradient corners (beyond 92% of the half-width); the moon artwork ends well inside that. */
+    .portal .at-hero { overflow: hidden; }
+    .portal .at-portal { max-width: 520px; position: relative; }
+    .portal .at-portal::before {
+      content: "";
+      position: absolute;
+      left: 50%; top: 50%;
+      width: 300%; height: 300%;
+      transform: translate(-50%, -50%);
+      background: radial-gradient(circle closest-side, #2b1838 0%, #241530 33.3%, #1b1338 37%, #101130 42.7%, rgba(16,17,48,0.55) 62%, rgba(16,17,48,0) 100%);
+      pointer-events: none;
+      z-index: 0;
+    }
+    .portal .at-portal-video {
+      position: relative; z-index: 1;
+      display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: contain;
+      background: transparent;
+      -webkit-mask-image: radial-gradient(circle closest-side, #000 92%, transparent 100%);
+      mask-image: radial-gradient(circle closest-side, #000 92%, transparent 100%);
+    }
+    .portal .at-hero .wrap > *:not(.at-portal) { position: relative; z-index: 2; }
+    .portal .at-hero-note { max-width: 520px; margin: 22px auto 0; font-size: 15px; line-height: 1.6; color: var(--d-muted); }
+    .portal .at-ritual-note { margin: 0 0 6px; font-size: 16px; line-height: 1.55; color: var(--a-accent); }
+    .portal .at-hero .title { font-size: clamp(44px, 6.4vw, 80px); margin-bottom: 0.3em; }
+    .portal .at-hero .lede-green { max-width: 720px; margin-left: auto; margin-right: auto; }
+    .portal .at-split { padding: 104px 0; }
+    .portal .at-split-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 80px;
+      align-items: center;
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+    .portal .at-split--flip .at-photo { order: 2; }
+    .portal .at-photo--tall { max-width: 440px; width: 100%; justify-self: center; }
+    .portal .at-split .section-head { text-align: left; margin-bottom: 28px; }
+    .portal .at-split .section-head .rule { margin-left: 0; }
+    .portal .at-split .body-copy p { margin: 0 0 1.1em; }
+    .portal .at-receive { list-style: none; padding: 0; margin: 8px 0 0; }
+    .portal .at-receive li {
+      position: relative;
+      padding: 18px 0 18px 34px;
+      border-top: 1px solid rgba(var(--a-accent-rgb), 0.2);
+      line-height: 1.6;
+    }
+    .portal .at-receive li:last-child { border-bottom: 1px solid rgba(var(--a-accent-rgb), 0.2); }
+    .portal .at-receive li::before { content: "\2727"; position: absolute; left: 4px; top: 18px; color: var(--a-accent); }
+    .portal .at-placeholder {
+      display: inline-block;
+      padding: 2px 8px;
+      border: 1px dashed var(--a-accent);
+      border-radius: 3px;
+      color: var(--a-accent);
+      font-size: 0.92em;
+    }
+    /* Pricing: spacious, quiet, high-end */
+    .portal .at-offer { padding: 160px 0; }
+    .portal .at-offer .p-offer-grid { gap: 96px; max-width: 1120px; margin: 0 auto; }
+    .portal .at-offer .p-offer-card { padding: 80px 56px 72px; max-width: 560px; }
+    .portal .at-offer .p-offer-card .price { font-size: clamp(64px, 7vw, 88px); font-weight: 400; letter-spacing: 0.02em; margin: 28px 0 10px; }
+    .portal .at-offer .at-price-note { font-size: 15px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--d-muted); margin: 0 0 8px; }
+    .portal .at-offer .at-includes { list-style: none; padding: 0; margin: 0 auto 40px; max-width: 380px; text-align: left; }
+    .portal .at-offer .at-includes li { position: relative; padding: 10px 0 10px 28px; line-height: 1.55; color: var(--d-text); }
+    .portal .at-offer .at-includes li::before { content: "\2727"; position: absolute; left: 0; top: 10px; color: var(--a-accent); }
+    .portal .at-offer .at-details { margin: 0 auto 36px; font-size: 15px; line-height: 1.8; color: var(--d-muted); }
+    @media (max-width: 960px) {
+      .portal .at-hero { padding: 64px 0 56px; }
+      .portal .at-hero .at-photo { max-width: 300px; margin-bottom: 40px; }
+      .portal .at-split { padding: 72px 0; }
+      .portal .at-split-grid { grid-template-columns: 1fr; gap: 40px; }
+      .portal .at-split--flip .at-photo { order: 0; }
+      .portal .at-split .at-photo { max-width: 520px; margin: 0 auto; width: 100%; }
+      .portal .at-split .at-photo--tall { max-width: 420px; }
+      .portal .at-split .section-head { text-align: center; }
+      .portal .at-split .section-head .rule { margin-left: auto; margin-right: auto; }
+      .portal .at-offer { padding: 96px 0; }
+      .portal .at-offer .p-offer-grid { gap: 48px; }
+      .portal .at-offer .p-offer-card { padding: 56px 24px 52px; }
+    }
+    /* Photo credits: small and quiet, always below the photo, never over it */
+    .portal .at-credit { margin: 12px 0 0; font-size: 11.5px; line-height: 1.5; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(242,235,227,0.5); text-align: left; }
+    .portal .at-credit a { color: inherit; text-decoration: none; border-bottom: 1px solid rgba(242,235,227,0.22); transition: color .2s, border-color .2s; }
+    .portal .at-credit a:hover, .portal .at-credit a:focus-visible { color: rgba(228,208,168,0.9); border-color: rgba(228,208,168,0.6); }
+    /* Cosmic Clock chart: transparent PNG, shown whole, sits right on the section background */
+    .portal .at-chart { margin-top: 88px; }
+    .portal .at-chart-fig { max-width: 720px; margin: 0 auto; text-align: center; }
+    .portal .at-chart-title { font-size: clamp(30px, 3.6vw, 44px); margin: 0 0 28px; }
+    .portal .at-chart-fig img { display: block; width: 100%; height: auto; object-fit: contain; margin: 0 auto; }
+    .portal .at-credit.center { text-align: center; }
+    @media (max-width: 720px) { .portal .at-chart { margin-top: 56px; } .portal .at-chart-title { margin-bottom: 18px; } }
+    /* Interactive chart: square, whole, the still shows until the live chart loads */
+    .portal .at-chart-frame { position: relative; width: 100%; aspect-ratio: 1 / 1; margin: 0 auto; background: #0f0a0c url("cosmic-clock-full-moon.png") center / contain no-repeat; border-radius: 6px; overflow: hidden; }
+    .portal .at-chart-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; background: transparent; }
+    .portal .at-chart-cta { margin: 22px 0 0; text-align: center; font-size: 15px; letter-spacing: 0.16em; text-transform: uppercase; }
+    .portal .at-chart-cta a { color: var(--a-accent); text-decoration: none; border-bottom: 1px solid rgba(var(--a-accent-rgb), 0.45); padding-bottom: 3px; }
+    .portal .at-chart-cta a:hover { border-color: var(--a-accent); }
+    .portal .at-chart-fig .at-credit { margin-top: 14px; }
+    /* Planet list: two quiet columns */
+    .portal .at-planets { list-style: none; padding: 0; margin: 56px auto 0; max-width: 640px; display: grid; grid-template-columns: 1fr 1fr; column-gap: 64px; text-align: left; }
+    .portal .at-planets li { display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-bottom: 1px solid rgba(var(--a-accent-rgb), 0.16); font-size: 16px; line-height: 1.4; }
+    .portal .at-pl-name { color: var(--a-accent); letter-spacing: 0.06em; }
+    .portal .at-pl-pos { color: var(--d-text); font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .portal .at-pl-pos abbr { text-decoration: none; font-size: 12px; letter-spacing: 0.1em; color: var(--d-muted); margin-left: 4px; }
+    .portal .at-planets-note { margin: 22px 0 0; text-align: center; font-size: 13px; letter-spacing: 0.08em; color: var(--d-muted); }
+    @media (max-width: 720px) { .portal .at-planets { grid-template-columns: 1fr; max-width: 420px; margin-top: 40px; } .portal .at-planets li { font-size: 15px; padding: 12px 0; } }
+    /* Offer: full-width moon band above the card; its glow continues sideways to the edges, no square edges */
+    .portal .at-offer { overflow: hidden; padding-top: 120px; }
+    .portal .at-offer-band { position: relative; display: flex; justify-content: center; margin: 0 0 72px; }
+    .portal .at-band-portal { position: relative; width: min(560px, 86vw); }
+    .portal .at-band-portal::before {
+      content: ""; position: absolute; left: 50%; top: 50%;
+      width: 100vw; height: calc(100% + 160px);
+      transform: translate(-50%, -50%);
+      background: radial-gradient(ellipse closest-side, #1b1338 0%, #101130 55%, rgba(16,17,48,0.55) 78%, rgba(16,17,48,0) 100%);
+      pointer-events: none; z-index: 0;
+    }
+    .portal .at-band-portal .at-portal-video { position: relative; z-index: 1; }
+    .portal .at-offer .at-offer-single { display: block; max-width: 640px; }
+    .portal .at-offer .at-offer-single .p-offer-card { margin: 0 auto; max-width: 640px; position: relative; z-index: 2; }
+    @media (max-width: 720px) { .portal .at-offer { padding-top: 72px; } .portal .at-offer-band { margin-bottom: 40px; } }
+    /* On phones Cosmic Clock opens on its time dial, not the wheel, so show the still there and link out */
+    @media (max-width: 720px) { .portal .at-chart-frame iframe { display: none; } .portal .at-chart-frame { border-radius: 0; background-color: transparent; } }
+    /* Horizontal booking card on desktop: offer on the left, booking on the right */
+    .portal .at-offer .at-offer-single { max-width: 1120px; }
+    .portal .at-offer .at-offer-single .p-offer-card { max-width: 1120px; display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 0; padding: 80px 0; text-align: center; }
+    .portal .at-card-left, .portal .at-card-right { padding: 0 72px; }
+    .portal .at-card-right { border-left: 1px solid rgba(var(--a-accent-rgb), 0.22); }
+    .portal .at-offer .at-card-left .at-includes { margin-bottom: 28px; }
+    .portal .at-offer .at-card-left .at-details { margin-bottom: 0; }
+    .portal .at-card-right .p-pay { margin: 0; }
+    .portal .at-card-right .at-ritual-note { margin-bottom: 28px; font-size: 17px; }
+    .portal .at-close-date { margin: 32px 0 0; padding-top: 24px; border-top: 1px solid rgba(var(--a-accent-rgb), 0.16); font-size: 15px; line-height: 1.7; color: var(--d-muted); }
+    @media (max-width: 900px) {
+      .portal .at-offer .at-offer-single .p-offer-card { grid-template-columns: 1fr; padding: 56px 0 52px; max-width: 640px; }
+      .portal .at-card-left, .portal .at-card-right { padding: 0 24px; }
+      .portal .at-card-right { border-left: 0; border-top: 1px solid rgba(var(--a-accent-rgb), 0.22); margin-top: 40px; padding-top: 40px; }
+    }
+
+    /* Magdalena Rising — editorial design pass */
+    .portal.mr-page .body-copy {
+      font-weight: 400;
+      font-style: normal;
+      font-size: 17.5px;
+      line-height: 1.85;
+    }
+    .portal.mr-page .at-hero {
+      padding: 28px 0 40px;
+      text-align: left;
+      min-height: calc(100svh - var(--header-h));
+      display: flex;
+      align-items: center;
+    }
+    .portal.mr-page .at-hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.12fr) minmax(340px, 1.08fr);
+      gap: 32px 36px;
+      align-items: center;
+      width: 100%;
+      max-width: 1340px;
+    }
+    .portal.mr-page .at-hero-orb { margin: 0; max-width: 630px; width: 100%; }
+    .portal.mr-page .at-hero-orb .at-graphic-video,
+    .portal.mr-page .at-hero-orb img {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: calc(100svh - var(--header-h) - 56px);
+      aspect-ratio: 1 / 1;
+      object-fit: contain;
+      object-position: center;
+      background: transparent;
+      box-shadow: none;
+    }
+    .portal.mr-page .at-hero-copy { max-width: none; min-width: 0; padding-top: 4px; }
+    .portal.mr-page .at-hero .eyebrow {
+      margin: 0 0 18px;
+      letter-spacing: 0.22em;
+      font-size: 0.9rem;
+    }
+    .portal.mr-page .at-hero .title { margin-bottom: 0; }
+    .portal.mr-page .at-hero .p-name-main {
+      display: block;
+      white-space: nowrap;
+      font-size: clamp(2.15rem, 5.2vw, 4.3rem);
+      line-height: 1.08;
+    }
+    .portal.mr-page .at-hero .p-name-sub {
+      display: block;
+      margin-top: 1.05em;
+      font-size: 16px;
+      letter-spacing: 0.18em;
+      line-height: 1.65;
+      font-weight: 400;
+    }
+    .portal.mr-page .at-hero-note {
+      max-width: 36em;
+      margin: 28px 0 0;
+      font-size: 20px;
+      line-height: 1.8;
+    }
+    .portal.mr-page .at-hero-ends {
+      max-width: 36em;
+      margin: 12px 0 0;
+      font-size: 17px;
+      line-height: 1.6;
+      color: var(--d-muted);
+    }
+    .portal.mr-page .at-hero-cta { margin: 36px 0 0; }
+    .portal.mr-page .at-hero-cta .btn {
+      min-height: 60px;
+      padding: 1.05em 2.15em;
+      font-size: 0.95rem;
+    }
+
+    .portal.mr-page .at-split { padding: 100px 0; }
+    .portal.mr-page .at-split-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.92fr) minmax(0, 1fr);
+      gap: 112px;
+      align-items: center;
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+    .portal.mr-page .at-story--wide .at-split-grid {
+      grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+    }
+    .portal.mr-page .at-story--still .at-split-grid {
+      grid-template-columns: minmax(0, 0.84fr) minmax(0, 1fr);
+      gap: 96px;
+    }
+    .portal.mr-page .at-split--flip .at-photo { order: 2; }
+    .portal.mr-page .at-story--still .at-photo {
+      max-width: 420px;
+      width: 100%;
+      justify-self: end;
+    }
+    .portal.mr-page .at-copy { max-width: 460px; padding-top: 8px; }
+    .portal.mr-page .at-garment-cta { margin: 28px 0 0; }
+    .portal.mr-page .at-garment-cta .btn {
+      max-width: 100%;
+      height: auto;
+      white-space: normal;
+      text-align: center;
+    }
+    .portal.mr-page .at-split .body-copy { max-width: 38em; }
+    .portal.mr-page .at-split .body-copy p { margin: 0 0 1.25em; }
+    .portal.mr-page .at-split .body-copy p:last-child { margin-bottom: 0; }
+    .portal.mr-page .at-split .section-head { text-align: left; margin-bottom: 32px; }
+    .portal.mr-page .at-split .section-head .rule { margin-left: 0; }
+
+    .portal.mr-page .at-photo { margin: 0; }
+    .portal.mr-page .at-photo {
+      overflow: visible;
+    }
+    .portal.mr-page .at-photo img {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: none;
+      aspect-ratio: auto;
+      object-fit: contain;
+      object-position: center;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.4);
+    }
+
+    .portal.mr-page .at-reading { padding: 96px 0; }
+    .portal.mr-page .at-reading-inner { max-width: 680px; margin: 0 auto; text-align: center; }
+    .portal.mr-page .at-reading .at-portrait {
+      margin: 0 auto 72px;
+      max-width: 540px;
+      width: 100%;
+    }
+    .portal.mr-page .at-reading .at-portrait img {
+      display: block;
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+      box-shadow: 0 28px 70px rgba(0,0,0,0.4);
+    }
+    .portal.mr-page .at-graphic { margin: 0 auto 72px; max-width: 600px; width: 100%; }
+    .portal.mr-page .at-graphic-video,
+    .portal.mr-page .at-graphic img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1 / 1;
+      object-fit: contain;
+      background: transparent;
+      box-shadow: none;
+    }
+    .portal.mr-page .at-reading .section-head { text-align: center; margin-bottom: 32px; }
+    .portal.mr-page .at-reading .section-head .rule { margin-left: auto; margin-right: auto; }
+    .portal.mr-page .at-reading .body-copy { max-width: 36em; margin: 0 auto; text-align: center; }
+    .portal.mr-page .at-reading .body-copy p { margin: 0 0 1.25em; }
+    .portal.mr-page .at-reading .body-copy p:last-child { margin-bottom: 0; }
+
+    .portal.mr-page .at-cinematic { padding: 36px 0 88px; }
+    .portal.mr-page .at-cinematic .wrap { max-width: 1280px; }
+    .portal.mr-page .at-wide { margin: 0; }
+    .portal.mr-page .at-wide img {
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.35);
+    }
+
+    .portal.mr-page .p-words { padding: 56px 0 64px; }
+    .portal.mr-page .p-words-list {
+      max-width: 680px;
+      margin: 28px auto 0;
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+    }
+    .portal.mr-page .p-words-list--robe {
+      max-width: 720px;
+      margin-top: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+      align-items: stretch;
+    }
+    .portal.mr-page .p-words-list--robe.is-ready {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+    .portal.mr-page .p-words-track {
+      position: relative;
+    }
+    .portal.mr-page .p-words-list--robe.is-ready .p-words-track {
+      transition: height 1.6s ease;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .portal.mr-page .p-words-list--robe.is-ready .p-words-track {
+        transition: none;
+      }
+    }
+    .portal.mr-page .p-words-card {
+      display: grid;
+      grid-template-columns: minmax(0, 0.86fr) minmax(0, 1.14fr);
+      gap: 40px 64px;
+      align-items: center;
+      margin: 0;
+    }
+    .portal.mr-page .p-words-list--robe .p-words-card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+      margin: 0;
+    }
+    .portal.mr-page .p-words-list--robe.is-ready .p-words-card {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 0;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 1.6s ease, visibility 1.6s ease;
+      z-index: 0;
+    }
+    .portal.mr-page .p-words-list--robe.is-ready .p-words-card.is-active {
+      position: relative;
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      z-index: 1;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .portal.mr-page .p-words-list--robe.is-ready .p-words-card {
+        transition: none;
+      }
+    }
+    .portal.mr-page .p-words-card:nth-child(even) .p-words-photo { order: 2; }
+    .portal.mr-page .p-words-list--robe .p-words-card:nth-child(even) .p-words-photo { order: 0; }
+    .portal.mr-page .p-words-photo { margin: 0; overflow: visible; }
+    .portal.mr-page .p-words-list--robe .p-words-photo {
+      width: 100%;
+      max-width: 200px;
+      margin: 0 auto;
+    }
+    .portal.mr-page .p-words-photo img {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: none;
+      aspect-ratio: auto;
+      object-fit: contain;
+      object-position: center;
+      background: transparent;
+      box-shadow: 0 12px 28px rgba(0,0,0,0.35);
+    }
+    .portal.mr-page .p-words-card .p-words-item {
+      text-align: left;
+      margin: 0;
+      width: 100%;
+    }
+    .portal.mr-page .p-words-card .p-words-item::before { content: none; }
+    .portal.mr-page .p-words-card .p-words-item p {
+      margin: 0 0 0.65em;
+      font-size: 15px;
+      line-height: 1.5;
+    }
+    .portal.mr-page .p-words-card .p-words-item p:last-of-type { margin-bottom: 0.75em; }
+    .portal.mr-page .p-words-card footer {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 3px;
+    }
+    .portal.mr-page .p-words-loc {
+      display: block;
+      font-family: var(--sans);
+      font-size: 11px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--d-muted);
+    }
+    .portal.mr-page .p-words-controls {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      margin-top: 22px;
+      grid-column: 1;
+    }
+    .portal.mr-page .p-words-btn {
+      appearance: none;
+      background: transparent;
+      border: 0;
+      padding: 8px 10px;
+      margin: 0;
+      color: var(--d-muted);
+      cursor: pointer;
+      opacity: 0.5;
+      transition: opacity 0.8s ease, color 0.8s ease;
+      line-height: 0;
+    }
+    .portal.mr-page .p-words-btn:hover,
+    .portal.mr-page .p-words-btn:focus-visible {
+      opacity: 1;
+      color: var(--a-accent);
+      outline: none;
+    }
+    .portal.mr-page .p-words-btn svg { display: block; width: 22px; height: 22px; }
+    .portal.mr-page .p-words-dots {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .portal.mr-page .p-words-dot {
+      appearance: none;
+      border: 0;
+      width: 7px;
+      height: 7px;
+      padding: 0;
+      border-radius: 50%;
+      background: var(--d-muted);
+      opacity: 0.4;
+      cursor: pointer;
+      transition: opacity 0.8s ease, transform 0.8s ease, background-color 0.8s ease;
+    }
+    .portal.mr-page .p-words-dot.is-active {
+      opacity: 1;
+      background: var(--a-accent);
+      transform: scale(1.15);
+    }
+    .portal.mr-page .p-words-dot:hover,
+    .portal.mr-page .p-words-dot:focus-visible {
+      opacity: 0.9;
+      outline: none;
+    }
+    .portal.mr-page .at-offer { padding: 80px 0 112px; overflow: hidden; }
+    .portal.mr-page .at-offer .at-offer-single { max-width: 1160px; }
+    .portal.mr-page .at-offer .at-offer-single .p-offer-card { padding: 64px 0; }
+    .portal.mr-page .at-offer .at-card-left,
+    .portal.mr-page .at-offer .at-card-right { padding: 0 80px; }
+    .portal.mr-page .p-intake { padding: 96px 0; }
+    .portal.mr-page .p-form-intro { max-width: 36em; margin-left: auto; margin-right: auto; }
+    .portal.mr-page .p-field--check { margin-top: 4px; }
+    .portal.mr-page .p-check {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      cursor: pointer;
+      font-family: var(--sans);
+      font-size: 15px;
+      letter-spacing: 0.02em;
+      text-transform: none;
+      line-height: 1.45;
+      color: var(--d-text);
+    }
+    .portal.mr-page .p-check input[type="checkbox"] {
+      width: 1.1em;
+      height: 1.1em;
+      margin: 0.15em 0 0;
+      flex: none;
+      accent-color: var(--a-accent);
+    }
+    .portal.mr-page .p-gift-fields { display: none; gap: 20px; }
+    .portal.mr-page .p-gift-fields.is-open { display: grid; }
+    .portal.mr-page .p-gift-note {
+      margin: 0;
+      font-size: 14.5px;
+      line-height: 1.5;
+      color: var(--d-muted);
+    }
+    .portal.mr-page .p-back { padding: 72px 0 88px; }
+
+    @media (max-width: 960px) {
+      .portal.mr-page .at-hero {
+        min-height: 0;
+        padding: 20px 0 64px;
+        text-align: center;
+      }
+      .portal.mr-page .at-hero-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        max-width: none;
+      }
+      .portal.mr-page .at-hero-orb { margin: 0 auto; width: 100%; max-width: 100%; }
+      .portal.mr-page .at-hero-orb .at-graphic-video,
+      .portal.mr-page .at-hero-orb img {
+        max-height: none;
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+      }
+      .portal.mr-page .at-hero-copy { max-width: none; margin: 0 auto; }
+      .portal.mr-page .at-hero .p-name-main {
+        white-space: normal;
+        font-size: clamp(1.9rem, 9.5vw, 2.95rem);
+      }
+      .portal.mr-page .at-hero-note { margin: 24px auto 0; }
+      .portal.mr-page .at-hero-ends { margin: 10px auto 0; }
+      .portal.mr-page .at-hero-cta { margin-top: 28px; }
+      .portal.mr-page .at-reading .at-portrait { max-width: 86vw; margin-bottom: 48px; }
+      .portal.mr-page .at-split { padding: 64px 0; }
+      .portal.mr-page .at-split-grid,
+      .portal.mr-page .at-story--wide .at-split-grid,
+      .portal.mr-page .at-story--still .at-split-grid {
+        grid-template-columns: 1fr;
+        gap: 36px;
+      }
+      .portal.mr-page .at-split--flip .at-photo { order: 0; }
+      .portal.mr-page .at-story--still .at-photo,
+      .portal.mr-page .at-split .at-photo {
+        max-width: 100%;
+        margin: 0 auto;
+        justify-self: center;
+      }
+      .portal.mr-page .at-copy { max-width: none; padding-top: 0; }
+      .portal.mr-page .at-split .section-head { text-align: left; }
+      .portal.mr-page .at-reading { padding: 72px 0; }
+      .portal.mr-page .at-graphic { max-width: 100%; margin-bottom: 48px; }
+      .portal.mr-page .at-cinematic { padding: 16px 0 64px; }
+      .portal.mr-page .p-words { padding: 44px 0 52px; }
+      .portal.mr-page .p-words-list { gap: 28px; margin-top: 24px; }
+      .portal.mr-page .p-words-list--robe {
+        max-width: 100%;
+        margin-top: 24px;
+      }
+      .portal.mr-page .p-words-card {
+        grid-template-columns: 1fr;
+        gap: 14px;
+      }
+      .portal.mr-page .p-words-card:nth-child(even) .p-words-photo { order: 0; }
+      .portal.mr-page .p-words-photo,
+      .portal.mr-page .p-words-list--robe .p-words-photo { max-width: 160px; }
+      .portal.mr-page .p-words-card .p-words-item p { font-size: 14.5px; line-height: 1.5; }
+      .portal.mr-page .p-words-controls { margin-top: 18px; }
+      .portal.mr-page .at-offer { padding: 64px 0 80px; }
+      .portal.mr-page .at-offer .at-offer-single .p-offer-card { padding: 56px 0 52px; }
+      .portal.mr-page .at-offer .at-card-left,
+      .portal.mr-page .at-offer .at-card-right { padding: 0 24px; }
+      .portal.mr-page .p-intake { padding: 72px 0; }
+      .portal.mr-page .p-back { padding: 64px 0 80px; }
+    }
   </style>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNWGR4YDGB"></script>
   <script>
@@ -114,7 +712,7 @@
         </ul>
       </nav>
       <div class="nav-actions">
-        <a class="btn btn-primary btn-sm nav-cta" href="#readings">Book a reading</a>
+        <a class="btn btn-primary btn-sm nav-cta" href="#offer">Book a reading</a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu"><span></span><span></span><span></span></button>
       </div>
     </div>
@@ -129,7 +727,7 @@
         <li><a href="../offerings/">Offerings</a></li>
       </ul>
       <div class="mobile-menu-foot">
-        <a class="btn btn-light" href="#readings">Book a reading</a>
+        <a class="btn btn-light" href="#offer">Book a reading</a>
         <div class="small-links">
           <a href="https://open.spotify.com/show/7aiuVvWeplDXFJOmTFpwqc" target="_blank" rel="noopener">Podcast</a>
           <a href="../contact/">Contact</a>
@@ -139,111 +737,270 @@
     </nav>
   </div>
 
-  <main class="portal portal--dark portal--alt portal--scorpio-garnet" id="top">
-    <!-- Tints for the line-art graphics (originals are light grey on transparent; never cropped) -->
-    <svg class="p-defs" width="0" height="0" aria-hidden="true" focusable="false">
-      <filter id="p-tint-gold" color-interpolation-filters="sRGB"><feFlood flood-color="#E2C08D" result="c"/><feComposite in="c" in2="SourceAlpha" operator="in"/></filter>
-      <filter id="p-tint-green" color-interpolation-filters="sRGB"><feFlood flood-color="#395F1C" result="c"/><feComposite in="c" in2="SourceAlpha" operator="in"/></filter>
-      <filter id="p-tint-blue" color-interpolation-filters="sRGB"><feFlood flood-color="#2972AE" result="c"/><feComposite in="c" in2="SourceAlpha" operator="in"/></filter>
-      <filter id="p-tint-champagne" color-interpolation-filters="sRGB"><feFlood flood-color="#EAD9B5" result="c"/><feComposite in="c" in2="SourceAlpha" operator="in"/></filter>
-      <filter id="p-tint-rosegold" color-interpolation-filters="sRGB"><feFlood flood-color="#D8A79A" result="c"/><feComposite in="c" in2="SourceAlpha" operator="in"/></filter>
-      <filter id="p-tint-rosegold-deep" color-interpolation-filters="sRGB"><feFlood flood-color="#D9A28E" result="c"/><feComposite in="c" in2="SourceAlpha" operator="in"/></filter>
-    </svg>
+  <main class="portal portal--dark portal--alt portal--scorpio-garnet mr-page" id="top">
+    <!-- Magdalena Rising, live at /portal/. -->
 
-    <!-- HERO -->
     <section class="section white p-thanks" id="thank-you" hidden aria-live="polite">
       <div class="wrap p-thanks-wrap">
         <p class="p-thanks-mark" aria-hidden="true">&#10022;</p>
-        <h2 class="title center">Thank you, your reading is reserved.</h2>
-        <p class="body-copy center">I&rsquo;m so glad to share this Venus Direct transmission with you. I&rsquo;ll be in touch by email with your reading. If you paid with Stripe, your birth details were received with your payment, so there is nothing more you need to&nbsp;do.</p>
-        <p class="p-thanks-note">Paid with Venmo instead? Please share your birth details in the <a href="#birth-details">form below</a>.</p>
+        <h2 class="title center">Thank you for saying yes.</h2>
+        <p class="body-copy center">Thank you for saying yes. If you&rsquo;ve booked a reading, I&rsquo;ll be in touch to schedule&nbsp;it.</p>
+        <p class="p-thanks-note">Please share your birth details in the <a href="#birth-details">form below</a>.</p>
       </div>
     </section>
 
-    <section class="section white p-hero">
-      <div class="p-hero-rose" aria-hidden="true">
-        <img class="p-spin p-gold" src="../assets/portal/rose-moons.png" alt="" width="1200" height="1201">
-      </div>
-      <div class="wrap p-hero-copy">
-        <h1 class="title center p-name"><span class="p-name-main">Venus Direct Transmission</span><span class="p-name-sub">Your Venus Direct reading</span></h1>
-        <p class="lede-green">Venus and Mercury are both direct today, November&nbsp;13th, the day of the goddess.</p>
-        <p class="p-hero-cta"><a class="btn btn-solid" href="#offer">Book now your Venus Direct reading</a></p>
+    <!-- HERO -->
+    <section class="section white at-hero">
+      <div class="wrap at-hero-grid">
+        <figure class="at-photo at-hero-orb">
+          <video class="at-graphic-video" autoplay muted loop playsinline preload="auto" poster="../assets/portal/venus-robe/magdalene-reading-graphic-orb.png" width="1080" height="1080" aria-label="Golden orbits forming a rose around a heart over a crescent moon, on a deep red field of stars">
+            <source src="../assets/portal/venus-robe/magdalene-reading-graphic-orb.webm" type="video/webm">
+            <source src="../assets/portal/venus-robe/magdalene-reading-graphic-orb.mp4" type="video/mp4">
+            <img src="../assets/portal/venus-robe/magdalene-reading-graphic-orb.png" alt="Golden orbits forming a rose around a heart over a crescent moon, on a deep red field of stars" width="1080" height="1080">
+          </video>
+        </figure>
+        <div class="at-hero-copy">
+          <p class="eyebrow">Friday, December&nbsp;4th</p>
+          <h1 class="title p-name"><span class="p-name-main">Magdalena Rising</span><span class="p-name-sub">The meeting of Venus, the Magdalene and the Moon &middot; A Priestess Rebirth</span></h1>
+          <p class="at-hero-note">The Magdalene Priestess Reading is $77.<br>Wear the Venus Robe, or order yours with the reading, and it&rsquo;s $44.</p>
+          <p class="at-hero-ends">Reading pricing ends on the Winter Solstice, December&nbsp;21st.</p>
+          <p class="at-hero-cta"><a class="btn btn-solid" href="#offer">See the offering</a></p>
+        </div>
       </div>
     </section>
 
-    <!-- ABOUT THIS DAY -->
-    <section class="section white p-story" id="about">
+    <section class="section gray at-split at-story">
+      <div class="wrap at-split-grid">
+        <figure class="at-photo">
+          <img src="../assets/portal/venus-robe/robe-heart.jpg" alt="A woman wrapped in the red Venus Robe, hands resting over her heart" width="960" height="1200" loading="lazy">
+        </figure>
+        <div class="at-copy">
+          <div class="section-head">
+            <p class="eyebrow">Friday, December 4th</p>
+            <hr class="rule short">
+            <h2 class="title">The day of the&nbsp;goddess</h2>
+          </div>
+          <div class="body-copy">
+            <p>Friday is the day of Venus, the day of the goddess. On the evening of Friday, December&nbsp;4th, Venus, the asteroid Magdalena, and the Moon come to their closest gathering around 10:30&nbsp;PM (MST), at zero degrees Scorpio.</p>
+            <p>Magdalena has been walking with Venus all year. They met in July, again on November&nbsp;12th, the day before Venus ended her retrograde, and on Friday they meet a third time at the threshold of Scorpio, the sign of death, rebirth, alchemy, and devotion.</p>
+            <p>I don&rsquo;t think it&rsquo;s an accident that the Magdalene frequency is speaking this loudly right now. I&rsquo;ve been feeling her near, and maybe you have&nbsp;too.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section white at-split at-split--flip at-story at-story--wide">
+      <div class="wrap at-split-grid">
+        <figure class="at-photo">
+          <img src="../assets/portal/venus-robe/robe-path.jpg" alt="A woman in the Venus Robe walks a stony path, the rose design on her back" width="960" height="1200" loading="lazy">
+        </figure>
+        <div class="at-copy">
+          <div class="section-head">
+            <p class="eyebrow">The Venus Robe</p>
+            <hr class="rule short">
+            <h2 class="title">A garment for the&nbsp;path</h2>
+          </div>
+          <div class="body-copy">
+            <p>A ceremonial garment for women walking the path of Mary Magdalene and the Rose Lineage. Featuring the Cosmic Rose sacred geometry and lunar phases, each robe is crafted from 100% organic cotton, manufactured in the USA, and blessed with the Magdalene Divine Union frequency.</p>
+            <p>This priestess robe is a reflection of your inner work, a tool for your embodiment, and a companion for your spiritual&nbsp;practice.</p>
+          </div>
+          <p class="at-garment-cta"><a class="btn btn-outline" href="https://shopanahata.com/" target="_blank" rel="noopener">Learn more about the robe here</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gray at-split at-split--flip at-story at-story--still">
+      <div class="wrap at-split-grid">
+        <figure class="at-photo">
+          <img src="../assets/portal/venus-robe/robe-gift.jpg" alt="A Venus Robe hand-wrapped in paper with dried roses and a wax-sealed note" width="960" height="1200" loading="lazy">
+        </figure>
+        <div class="at-copy">
+          <div class="section-head">
+            <p class="eyebrow">Gifting</p>
+            <hr class="rule short">
+            <h2 class="title">A robe for a&nbsp;sister</h2>
+          </div>
+          <div class="body-copy">
+            <p>The Venus Robe is a gift one woman gives another, for a sister, a daughter, or a teacher. Each robe is ceremonially blessed and hand&nbsp;packaged.</p>
+            <p>If you&rsquo;re giving a robe now through the Winter Solstice, December&nbsp;21st, the woman who receives it may take the Magdalene Priestess Reading for&nbsp;$44. For Christmas delivery in the U.S., please order by Wednesday, December&nbsp;16th. When you&rsquo;re ready, you can share her birth details in <a href="#birth-details">the form below</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section white at-reading">
+      <div class="wrap at-reading-inner">
+        <div class="at-reading-copy">
+          <div class="section-head">
+            <p class="eyebrow">This week</p>
+            <hr class="rule short">
+            <h2 class="title">Your Magdalene Priestess&nbsp;Reading</h2>
+          </div>
+          <div class="body-copy">
+            <p>A Magdalene Priestess Reading looks at a few key points in your chart, and how this Venus&ndash;Magdalena meeting at the start of Scorpio is moving through your life. You&rsquo;ll receive a recording of your reading.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gray at-cinematic">
       <div class="wrap">
-        <div class="section-head">
-          <p class="eyebrow center">Friday the 13th</p>
-          <hr class="rule short center">
-          <h2 class="title center">A day to honor the Goddess</h2>
-        </div>
-        <div class="body-copy center p-story-copy">
-          <p>This date has a much older meaning than the superstition we inherited. Before the Patriarchy took away from the feminine its inherent power, Friday the 13th was a day deeply connected to honoring the Goddess, connecting to lunar cycles and deepening into feminine mysteries.</p>
-          <p>Today both Venus and Mercury go direct! And with Venus in Libra, a sign she rules, there&rsquo;s a lot of awakening power that we can now access. This Venus Direct Transmission is a personal reading for that moment, to help you receive the message it holds for you, and to find balance between what was revealed during the retrograde portal and what you&rsquo;re now ready to bring into the world.</p>
-        </div>
+        <figure class="at-photo at-wide">
+          <img src="../assets/portal/venus-robe/robe-sisters.jpg" alt="Five women in red Venus Robes walk together across a field" width="1200" height="629" loading="lazy">
+        </figure>
       </div>
     </section>
 
     <!-- TESTIMONIALS -->
-    <section class="section white p-words" id="words">
+    <section class="section gray p-words" id="words">
       <div class="wrap">
         <div class="section-head">
           <hr class="rule short center">
           <h2 class="title center">In their words</h2>
         </div>
-        <div class="p-words-list">
-          <blockquote class="p-words-item">
-            <p>This was my first astrology reading and it was so supportive to receive especially as I was navigating so many complicated feelings. This reading exceeded my expectations&hellip; The reading gave me words to use to fill the void of expression as I was fully in the underworld&hellip; This was truly supportive to my experience and gave me some ease.</p>
-            <footer><cite>Coy</cite></footer>
-          </blockquote>
-          <blockquote class="p-words-item">
-            <p>Carolee explains astrology where you are&hellip; she knows I am still a beginner but also that I am learning and she encourages me through her transmissions to continue looking things over and finding what works best for me.</p>
-            <footer><cite>Sharee</cite></footer>
-          </blockquote>
-          <blockquote class="p-words-item">
-            <p>It feels good to be seen from a larger lens that feels like it&rsquo;s holding me through my trials and celebrations.</p>
-            <footer><cite>Erin</cite></footer>
-          </blockquote>
+        <div class="p-words-list p-words-list--robe" data-words-slideshow>
+          <figure class="p-words-card">
+            <div class="p-words-photo">
+              <img src="../assets/portal/venus-robe/testimonials/carolee.jpg" alt="Carolee - Venus Robe Creator" width="1200" height="1200" loading="lazy">
+            </div>
+            <blockquote class="p-words-item">
+            <p>I absolutely love my Venus Robe, whose beauty lies not only in her design, but in her versatility. I have worn my robe in yin yoga, in quiet moments at home, in meditation, in ceremony with other women, at sensual dance, in divine union with my beloved, and on sacred Mary Magdalene pilgrimages in Spain and France. This robe is not a costume for pretend, but a mantle of sacred connection for true source connection.</p>
+              <footer>
+                <cite>Carolee - Venus Robe Creator</cite>
+                <span class="p-words-loc">Lyons, CO</span>
+              </footer>
+            </blockquote>
+          </figure>
+
+          <figure class="p-words-card">
+            <div class="p-words-photo">
+              <img src="../assets/portal/venus-robe/testimonials/johannah-c.jpg" alt="Johannah C." width="1200" height="1600" loading="lazy">
+            </div>
+            <blockquote class="p-words-item">
+            <p>I literally felt this robe the first time I met Carolee, as she sat down next to me wearing one—I bought one from her and it was powerful accompaniment on the sacred Magdalene Path pilgrimage I led in France this past fall.</p>
+            <p>This robe has traveled the world with me and beyond the sacredness of the symbology of the Venus Path and red robe priestesses—it is crafted from high quality cotton that wears well in various climates and conditions</p>
+              <footer>
+                <cite>Johannah C.</cite>
+                <span class="p-words-loc">Denver, CO</span>
+              </footer>
+            </blockquote>
+          </figure>
+
+          <figure class="p-words-card">
+            <div class="p-words-photo">
+              <img src="../assets/portal/venus-robe/testimonials/keli-o.jpg" alt="Keli O." width="1068" height="1600" loading="lazy">
+            </div>
+            <blockquote class="p-words-item">
+            <p>I have been deeply honored to receive the power of the Venus Rose Magdalena robe. She has held me during sacred medicine ceremony (personally &amp; professionally), as well as wombyn circles and solo ritual practice. Sometimes I dance, shake, and move within Her sacred frequencies to support my physical body to come into alignment with the Ka body. My Venus Robe has helped me birth universes, and ushered me Home to my Self. I am She and She is me. No more hiding — siStars unite</p>
+              <footer>
+                <cite>Keli O.</cite>
+                <span class="p-words-loc">Colorado</span>
+              </footer>
+            </blockquote>
+          </figure>
+
+          <figure class="p-words-card">
+            <div class="p-words-photo">
+              <img src="../assets/portal/venus-robe/testimonials/keri-lynn-rose.jpg" alt="Keri Lynn Rose" width="1068" height="1600" loading="lazy">
+            </div>
+            <blockquote class="p-words-item">
+            <p>This Venus Robe called me as part of my initiation into my work with the Rose. She called in my journey to change my last name.</p>
+            <p>As I embody Rose as my lineage, I have been in deep communion and connection with her. I started making her medicine and holding Rose dietas, to help you commune with her too.</p>
+            <p>When Rose calls, she calls. Her medicine is powerful.</p>
+            <p>This robe, when I put it on was like a drop in the medicine of calling me back home.</p>
+            <p>She calls me to wear her. I look forward to many more times of sitting in her medicine and feeling it wrapped around me.</p>
+            <p>I love the attention to detail Carolee has put into this sacred garment.</p>
+            <p>You have to experience her to know.</p>
+            <p>If she calls, say yes to your heart. She knows.</p>
+              <footer>
+                <cite>Keri Lynn Rose</cite>
+                <span class="p-words-loc">Colorado</span>
+              </footer>
+            </blockquote>
+          </figure>
+
+          <figure class="p-words-card">
+            <div class="p-words-photo">
+              <img src="../assets/portal/venus-robe/testimonials/summer-k.jpg" alt="Summer K." width="800" height="800" loading="lazy">
+            </div>
+            <blockquote class="p-words-item">
+            <p>I bought this robe to use in sacred rituals and initiation ceremonies. I was looking for a specific color, fabric and style and it felt like beautiful alignment when I found the Venus robe. Bringing intentional ritual wear to my ceremonies has added a previously missing element that I can’t imagine being without now. This powerful priestess frequency coded robe has helped me through more than one initiation and will be a central element for many thresholds to come. It is very high quality, comfortable during all kinds of movement and it can be used in hot or cold conditions. I absolutely love it and it goes with me everywhere!</p>
+              <footer>
+                <cite>Summer K.</cite>
+                <span class="p-words-loc">American Fork, UT</span>
+              </footer>
+            </blockquote>
+          </figure>
+
+          <figure class="p-words-card">
+            <div class="p-words-photo">
+              <img src="../assets/portal/venus-robe/testimonials/megan-p.jpg" alt="Megan P." width="1000" height="1333" loading="lazy">
+            </div>
+            <blockquote class="p-words-item">
+            <p>When I first met Carolee, she was wearing the Anahata robe and I was immediately struck. As someone deeply ruled by Venus, and, whose life and work revolve around love, beauty, devotion, sensuality, and the rose… I felt claimed by it.</p>
+            <p>When I learned that Carolee had designed and manufactured these robes herself, and that I could acquire one, I didn’t hesitate to answer the call.</p>
+            <p>Since then, this robe has become a sacred part of my ritual life. It holds something ancient. A field. A frequency. Primal feminine codes.</p>
+            <p>There’s something powerful about having a single, iconic piece that shifts you the moment it touches your skin. It’s been an initiation. A remembering.</p>
+            <p>What moves me deeply is that it’s not only a standalone, one-of-a-kind piece,  its also an entry into sisterhood. The lineage of the rose 🌹 The shared devotion to beauty, eros, and embodied prayer. The recognition of: ahh yes you to, Sister</p>
+            <p>Over time, as I’ve witnessed ceremony, tears, prayer, pleasure, and magick woven into its fibers, I swear the robe itself feels more alive. Like the threads are carrying the prayers forward. As is the magick is compounding. It’s powerful ❤️‍🔥</p>
+            <p>This Venus robe has held me in the depths of my work. As a woman, a Lover, a Priestess, and a Guide.</p>
+            <p>Some pieces you wear.<br>
+              And some pieces initiate you.<br>
+              This one does both.</p>
+              <footer>
+                <cite>Megan P.</cite>
+                <span class="p-words-loc">Colorado</span>
+              </footer>
+            </blockquote>
+          </figure>
         </div>
       </div>
     </section>
 
     <!-- OFFER / PRICING -->
-    <section class="section gray p-offer" id="offer">
-      <div class="wrap p-offer-grid">
-        <div class="p-offer-media">
-          <img src="../assets/portal/carolee-priestess.jpg" alt="Carolee in a red gown, hands resting over her heart" width="932" height="1161" loading="lazy">
-        </div>
+    <section class="section white p-offer at-offer">
+      <div class="wrap p-offer-grid at-offer-single" id="offer">
         <div class="reading-card p-offer-card">
-          <img class="p-offer-rose p-spin p-gold" src="../assets/portal/rose-moons.png" alt="" aria-hidden="true">
-          <p class="eyebrow center">The day of the goddess</p>
-          <h2 class="p-name"><span class="p-name-main">Venus Direct Transmission</span><span class="p-name-sub">Your Venus Direct reading</span></h2>
-          <p class="tag">Book now your Venus Direct reading</p>
-          <p class="price p-price">$44</p>
+          <div class="at-card-left">
+          <p class="eyebrow center">Friday, December&nbsp;4th</p>
+          <h2 class="p-name"><span class="p-name-main">Magdalena Rising</span><span class="p-name-sub">The meeting of Venus, the Magdalene and the Moon &middot; A Priestess Rebirth</span></h2>
+          <p class="price p-price">$333</p>
+          <p class="at-price-note">Robe &middot; belt &middot; made in the USA</p>
           <hr class="rule short center">
+          <ul class="at-includes">
+            <li>The Venus Robe in 100% organic cotton, made in the USA</li>
+            <li>Ceremonially blessed and hand packaged</li>
+            <li>The Magdalene Priestess Reading, $77, or $44 for robe wearers</li>
+          </ul>
+          <p class="at-details">The $44 reading is for women who already wear the robe, or who are ordering one, from Monday, November&nbsp;30th, through the Winter Solstice, December&nbsp;21st.</p>
+          </div>
+          <div class="at-card-right">
           <div class="p-pay">
-            <a class="btn btn-solid" href="https://buy.stripe.com/fZu7sL1dbd1a4TA8lK2Ji08">Pay with Stripe &middot; $44</a>
-            <p class="p-pay-note">Stripe checkout gathers your birth details as you pay, so there is nothing more to&nbsp;fill&nbsp;in.</p>
-            <a class="btn btn-outline" href="https://venmo.com/u/carolee-beckham" target="_blank" rel="noopener">Pay with Venmo</a>
-            <p class="p-venmo">Venmo: <strong>@carolee-beckham</strong><br>Please send $44, and include your name and &ldquo;Venus Direct Transmission&rdquo; in the payment note, then fill in the <a href="#birth-details">birth-details form below</a>.</p>
+            <a class="btn btn-solid" href="https://buy.stripe.com/4gMbJ2gDjaGJg3Sercawo07" target="_blank" rel="noopener">Order your robe &middot; $333</a>
+            <p class="p-pay-note">At checkout, you can add the Magdalene Priestess Reading for $44. If you add it, please share your birth details there, and I&rsquo;ll be in touch to schedule&nbsp;it.</p>
+            <p class="p-pay-note"><a href="https://shopanahata.com/products/venus-robe" target="_blank" rel="noopener">or order on the Anahata shop</a></p>
+            <a class="btn btn-outline" href="https://buy.stripe.com/bJe9ATdZX6CM2LsfOc2Ji0a" target="_blank" rel="noopener">Reading only &middot; $77</a>
+            <a class="btn btn-outline" href="https://buy.stripe.com/4gMfZhaNL4uEeua59y2Ji0b" target="_blank" rel="noopener">Already wear the robe? &middot; $44</a>
+            <a class="btn btn-outline" href="https://venmo.com/u/innerdimensionsllc" target="_blank" rel="noopener">Pay with Venmo</a>
+            <p class="p-venmo">Venmo: <strong>@innerdimensionsllc</strong><br>For a reading, please send $77, or $44 if you already wear the robe or are ordering one (through the Winter Solstice, December&nbsp;21st), and include your name and &ldquo;Magdalene Priestess Reading&rdquo; in the payment note, then fill in the <a href="#birth-details">birth-details form below</a>.</p>
+          </div>
+            <p class="at-close-date">The $44 reading for women who wear the robe, or who are ordering one, is offered from Monday, November&nbsp;30th, through the Winter Solstice, December&nbsp;21st, at 11:59&nbsp;PM&nbsp;(MST).</p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- BIRTH DETAILS FORM -->
-    <section class="section white p-intake" id="birth-details">
+    <section class="section gray p-intake" id="birth-details">
       <div class="wrap p-form-wrap">
         <div class="section-head">
-          <p class="eyebrow center">Paying with Venmo?</p>
+          <p class="eyebrow center">For your reading</p>
           <hr class="rule short center">
           <h2 class="title center">Share your birth details</h2>
         </div>
-        <p class="body-copy center p-form-intro">If you paid with Venmo, please share your birth details here. (If you paid with Stripe, you already shared them at checkout.) The more exact your birth time, the more precise your reading. If you are unsure, share your best estimate and I'll work with&nbsp;it.</p>
-        <!-- Still the existing MailerLite form "Retrograde Revelations – Birth Details" (zhAbf3), group Retrograde Revelations. Flag: may want a new form/group for this offer. -->
-        <form class="p-form" data-portal-form data-ml-action="https://assets.mailerlite.com/jsonp/994210/forms/201967548572370250/subscribe" method="post" novalidate>
+        <p class="body-copy center p-form-intro">If you paid for a reading with Stripe, your birth details will come through with your payment, so there is nothing more you need to do. If you ordered a robe, or paid with Venmo, please share the birth details here. The more exact the birth time, the more precise the reading. If you&rsquo;re unsure, share your best estimate and I&rsquo;ll work with&nbsp;it. If this is a gift, tick the box below and share the recipient&rsquo;s name, email, and birth&nbsp;details.</p>
+        <!-- MailerLite form "Magdalene Priestess Reading – Birth Details" (5MHxBT), group 205594982879332129. -->
+        <form class="p-form" data-portal-form data-ml-action="https://assets.mailerlite.com/jsonp/994210/forms/205594987715364285/subscribe" method="post" novalidate>
           <div class="p-field">
             <label for="pf-name">Full name</label>
             <input id="pf-name" type="text" name="fields[name]" autocomplete="name" required>
@@ -251,6 +1008,24 @@
           <div class="p-field">
             <label for="pf-email">Email</label>
             <input id="pf-email" type="email" name="fields[email]" autocomplete="email" required>
+          </div>
+          <div class="p-field p-field--check">
+            <label class="p-check" for="pf-gift">
+              <input id="pf-gift" type="checkbox">
+              <span>This is a gift</span>
+            </label>
+            <input type="hidden" name="fields[is_gift]" id="pf-gift-flag" value="no">
+          </div>
+          <div class="p-gift-fields" id="pf-gift-fields">
+            <p class="p-gift-note">Please share the recipient&rsquo;s name and email here, and her birth details below, so I can make the reading for&nbsp;her.</p>
+            <div class="p-field">
+              <label for="pf-recipient-name">Recipient&rsquo;s name</label>
+              <input id="pf-recipient-name" type="text" name="fields[recipient_name]" autocomplete="name">
+            </div>
+            <div class="p-field">
+              <label for="pf-recipient-email">Recipient&rsquo;s email</label>
+              <input id="pf-recipient-email" type="email" name="fields[recipient_email]" autocomplete="email">
+            </div>
           </div>
           <div class="p-field-row">
             <div class="p-field">
@@ -274,12 +1049,13 @@
       </div>
     </section>
 
-    <section class="section gray tight p-back">
+    <section class="section white tight p-back">
       <p class="story-kicker">Looking for a full session?</p>
       <p class="center"><a class="btn btn-outline" href="../astrology/">Explore all Astrological Readings</a></p>
     </section>
 
   </main>
+
   <footer class="site-footer bg-night">
     <div class="container footer-grid">
       <div class="footer-brand">
@@ -336,6 +1112,134 @@
   </footer>
   <script src="../js/beta.js"></script>
   <script src="../js/portal.js"></script>
+  <script>
+    (function () {
+      var root = document.querySelector("[data-words-slideshow]");
+      if (!root) return;
+      var slides = Array.prototype.slice.call(root.querySelectorAll(".p-words-card"));
+      if (!slides.length) return;
+      var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      var i = 0;
+      var timer = null;
+      var paused = false;
+      var touchX = null;
+      var touchY = null;
+
+      var controls = document.createElement("div");
+      controls.className = "p-words-controls";
+      var prev = document.createElement("button");
+      prev.type = "button";
+      prev.className = "p-words-btn";
+      prev.setAttribute("aria-label", "Previous testimonial");
+      prev.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15.2 5.5 8.5 12l6.7 6.5"/></svg>';
+      var next = document.createElement("button");
+      next.type = "button";
+      next.className = "p-words-btn";
+      next.setAttribute("aria-label", "Next testimonial");
+      next.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8.8 5.5 15.5 12l-6.7 6.5"/></svg>';
+      var dotsWrap = document.createElement("div");
+      dotsWrap.className = "p-words-dots";
+      dotsWrap.setAttribute("role", "tablist");
+      dotsWrap.setAttribute("aria-label", "Choose a testimonial");
+      var dots = slides.map(function (slide, idx) {
+        var name = "";
+        var cite = slide.querySelector("cite");
+        if (cite) name = cite.textContent.trim();
+        var btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "p-words-dot";
+        btn.setAttribute("aria-label", name ? "Show " + name : "Show testimonial " + (idx + 1));
+        btn.addEventListener("click", function () { show(idx, true); });
+        dotsWrap.appendChild(btn);
+        return btn;
+      });
+      var track = document.createElement("div");
+      track.className = "p-words-track";
+      slides.forEach(function (slide) { track.appendChild(slide); });
+      root.insertBefore(track, root.firstChild);
+      controls.appendChild(prev);
+      controls.appendChild(dotsWrap);
+      controls.appendChild(next);
+      root.appendChild(controls);
+
+      root.setAttribute("role", "region");
+      root.setAttribute("aria-roledescription", "carousel");
+      root.setAttribute("aria-label", "In their words");
+      root.tabIndex = 0;
+
+      function setTrackHeight() {
+        var active = slides[i];
+        if (!active) return;
+        track.style.height = active.offsetHeight + "px";
+      }
+      function show(n, user) {
+        i = (n + slides.length) % slides.length;
+        slides.forEach(function (slide, idx) {
+          var on = idx === i;
+          slide.classList.toggle("is-active", on);
+          slide.setAttribute("aria-hidden", on ? "false" : "true");
+        });
+        dots.forEach(function (dot, idx) {
+          dot.classList.toggle("is-active", idx === i);
+          if (idx === i) dot.setAttribute("aria-current", "true");
+          else dot.removeAttribute("aria-current");
+        });
+        setTrackHeight();
+        if (user) restart();
+      }
+
+      function stop() {
+        if (timer) { clearInterval(timer); timer = null; }
+      }
+      function start() {
+        stop();
+        if (reduce || paused || document.hidden) return;
+        timer = setInterval(function () { show(i + 1, false); }, 7000);
+      }
+      function restart() { if (!paused) start(); }
+
+      prev.addEventListener("click", function () { show(i - 1, true); });
+      next.addEventListener("click", function () { show(i + 1, true); });
+      root.addEventListener("mouseenter", function () { paused = true; stop(); });
+      root.addEventListener("mouseleave", function () { paused = false; start(); });
+      root.addEventListener("focusin", function () { paused = true; stop(); });
+      root.addEventListener("focusout", function (e) {
+        if (!root.contains(e.relatedTarget)) { paused = false; start(); }
+      });
+      root.addEventListener("keydown", function (e) {
+        if (e.key === "ArrowLeft") { e.preventDefault(); show(i - 1, true); }
+        if (e.key === "ArrowRight") { e.preventDefault(); show(i + 1, true); }
+      });
+      root.addEventListener("touchstart", function (e) {
+        if (!e.changedTouches || !e.changedTouches[0]) return;
+        touchX = e.changedTouches[0].clientX;
+        touchY = e.changedTouches[0].clientY;
+        paused = true; stop();
+      }, { passive: true });
+      root.addEventListener("touchend", function (e) {
+        if (touchX == null || !e.changedTouches || !e.changedTouches[0]) { paused = false; start(); return; }
+        var dx = e.changedTouches[0].clientX - touchX;
+        var dy = e.changedTouches[0].clientY - touchY;
+        touchX = touchY = null;
+        if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) show(i + (dx < 0 ? 1 : -1), true);
+        paused = false; start();
+      }, { passive: true });
+      document.addEventListener("visibilitychange", function () {
+        if (document.hidden) stop(); else start();
+      });
+
+      show(0, false);
+      root.classList.add("is-ready");
+      setTrackHeight();
+      window.addEventListener("resize", setTrackHeight);
+      slides.forEach(function (slide) {
+        var img = slide.querySelector("img");
+        if (img && !img.complete) img.addEventListener("load", setTrackHeight);
+      });
+      start();
+    })();
+  </script>
+
   <span id="page-end" hidden></span>
 </body>
 </html>

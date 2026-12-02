@@ -4,8 +4,28 @@
   var form = document.querySelector("[data-portal-form]");
   if (!form) return;
   var status = form.querySelector(".p-form-status");
+  var gift = form.querySelector("#pf-gift");
+  var giftFields = form.querySelector("#pf-gift-fields");
+  var giftFlag = form.querySelector("#pf-gift-flag");
+  function syncGift() {
+    var on = !!(gift && gift.checked);
+    if (giftFields) giftFields.classList.toggle("is-open", on);
+    if (giftFlag) giftFlag.value = on ? "yes" : "no";
+    if (giftFields) {
+      var rec = giftFields.querySelectorAll("input");
+      for (var i = 0; i < rec.length; i++) {
+        if (on) rec[i].setAttribute("required", "required");
+        else rec[i].removeAttribute("required");
+      }
+    }
+  }
+  if (gift) {
+    gift.addEventListener("change", syncGift);
+    syncGift();
+  }
   form.addEventListener("submit", function (e) {
     e.preventDefault();
+    if (typeof syncGift === "function") syncGift();
     if (!form.checkValidity()) {
       form.reportValidity();
       return;

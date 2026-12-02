@@ -15,6 +15,24 @@
 */
 window.LIMITED_OFFERINGS = [
   {
+    name: "Magdalena Rising",
+    subtitle: "The meeting of Venus, the Magdalene and the Moon · A Priestess Rebirth",
+    kind: "Limited offering",
+    summary: "Venus and the asteroid Magdalena meet at zero degrees Scorpio on Friday, the day of the goddess. The Magdalene Priestess Reading is $77, or $44 for women who wear the Venus Robe, or who are ordering one, from Monday, November 30th, through the Winter Solstice, December 21st.",
+    transits: ["Venus", "Magdalena", "0° Scorpio"],
+    includes: [
+      "The Venus Robe, 100% organic cotton",
+      "Ceremonially blessed and hand packaged",
+      "Magdalene Priestess Reading, $77, or $44 for robe wearers"
+    ],
+    price: "$333",
+    priceNote: "Reading $77, or $44 for robe wearers Nov 30–Dec 21 (Winter Solstice)",
+    opens: "2026-11-30T00:00:00-07:00",
+    closes: "2026-12-21T23:59:00-07:00",
+    url: "/portal/#offer",
+    cta: "See the offering"
+  },
+  {
     name: "Awakening Transmission",
     subtitle: "Your Full Moon in Gemini Reading",
     kind: "Limited transit reading",
@@ -47,7 +65,7 @@ window.LIMITED_OFFERINGS = [
     priceNote: "Sliding scale · suggested $77",
     opens: "2026-10-14T00:00:00-06:00",
     closes: "2026-10-28T23:59:00-06:00",
-    url: "/portal/",
+    url: "/preview/venus-direct/",
     cta: "Receive your reading"
   }
 ];
