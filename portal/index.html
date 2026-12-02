@@ -680,7 +680,43 @@
       .portal.mr-page .p-intake { padding: 72px 0; }
       .portal.mr-page .p-back { padding: 64px 0 80px; }
     }
-  </style>
+  
+    .portal.mr-page .at-clock {
+      max-width: 680px;
+      margin: 56px auto 0;
+      padding: 0;
+      text-align: center;
+    }
+    .portal.mr-page .at-clock a.at-clock-link {
+      display: block;
+    }
+    .portal.mr-page .at-clock img {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: contain;
+    }
+    .portal.mr-page .at-clock figcaption {
+      margin: 16px 0 0;
+      font-size: 15.5px;
+      line-height: 1.55;
+      color: inherit;
+    }
+    .portal.mr-page .quote-card figcaption img {
+      object-fit: contain;
+      background: var(--card, #fff);
+    }
+    .portal.mr-page .quote-card blockquote p {
+      margin: 0 0 0.75em;
+    }
+    .portal.mr-page .quote-card blockquote p:last-child { margin-bottom: 0; }
+    .portal.mr-page .p-words .quotes {
+      margin-top: 12px;
+    }
+    @media (max-width: 759px) {
+      .portal.mr-page .at-clock { margin-top: 40px; max-width: 100%; }
+    }
+</style>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-JNWGR4YDGB"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -787,6 +823,15 @@
           </div>
         </div>
       </div>
+    
+      <div class="wrap">
+      <figure class="at-clock">
+        <a class="at-clock-link" href="https://cosmicclock.org/?t=20261205T053732Z" target="_blank" rel="noopener">
+          <img src="../assets/portal/venus-robe/priestess-rebirth.png" alt="The Cosmic Clock at the Priestess rebirth, Friday, December 4th, around 10:37 PM Mountain Time, with Venus and the Moon at the beginning of Scorpio" width="1080" height="1080" loading="lazy">
+        </a>
+        <figcaption>The moment of the Priestess rebirth: Friday, December&nbsp;4th, around 10:37&nbsp;PM (MST). <a href="https://cosmicclock.org/?t=20261205T053732Z" target="_blank" rel="noopener">Explore the live chart on Cosmic Clock</a>.</figcaption>
+      </figure>
+      </div>
     </section>
 
     <section class="section white at-split at-split--flip at-story at-story--wide">
@@ -852,58 +897,34 @@
     </section>
 
     <!-- TESTIMONIALS -->
-    <section class="section gray p-words" id="words">
+        <section class="section gray p-words" id="words" aria-labelledby="words-title">
       <div class="wrap">
         <div class="section-head">
           <hr class="rule short center">
-          <h2 class="title center">In their words</h2>
+          <h2 class="title center" id="words-title">In their words</h2>
         </div>
-        <div class="p-words-list p-words-list--robe" data-words-slideshow>
-          <figure class="p-words-card">
-            <div class="p-words-photo">
-              <img src="../assets/portal/venus-robe/testimonials/carolee.jpg" alt="Carolee - Venus Robe Creator" width="1200" height="1200" loading="lazy">
-            </div>
-            <blockquote class="p-words-item">
+        <div class="quotes">
+          <figure class="quote-card quote-card--long reveal">
+            <blockquote>
             <p>I absolutely love my Venus Robe, whose beauty lies not only in her design, but in her versatility. I have worn my robe in yin yoga, in quiet moments at home, in meditation, in ceremony with other women, at sensual dance, in divine union with my beloved, and on sacred Mary Magdalene pilgrimages in Spain and France. This robe is not a costume for pretend, but a mantle of sacred connection for true source connection.</p>
-              <footer>
-                <cite>Carolee - Venus Robe Creator</cite>
-                <span class="p-words-loc">Lyons, CO</span>
-              </footer>
             </blockquote>
+            <figcaption><img src="../assets/portal/venus-robe/testimonials/carolee.jpg" width="1200" height="1200" alt="Carolee - Venus Robe Creator" loading="lazy"><div>Carolee - Venus Robe Creator<span>Lyons, CO</span></div></figcaption>
           </figure>
-
-          <figure class="p-words-card">
-            <div class="p-words-photo">
-              <img src="../assets/portal/venus-robe/testimonials/johannah-c.jpg" alt="Johannah C." width="1200" height="1600" loading="lazy">
-            </div>
-            <blockquote class="p-words-item">
+          <figure class="quote-card quote-card--long reveal" style="--d: 1">
+            <blockquote>
             <p>I literally felt this robe the first time I met Carolee, as she sat down next to me wearing one—I bought one from her and it was powerful accompaniment on the sacred Magdalene Path pilgrimage I led in France this past fall.</p>
             <p>This robe has traveled the world with me and beyond the sacredness of the symbology of the Venus Path and red robe priestesses—it is crafted from high quality cotton that wears well in various climates and conditions</p>
-              <footer>
-                <cite>Johannah C.</cite>
-                <span class="p-words-loc">Denver, CO</span>
-              </footer>
             </blockquote>
+            <figcaption><img src="../assets/portal/venus-robe/testimonials/johannah-c.jpg" width="1200" height="1600" alt="Johannah C." loading="lazy"><div>Johannah C.<span>Denver, CO</span></div></figcaption>
           </figure>
-
-          <figure class="p-words-card">
-            <div class="p-words-photo">
-              <img src="../assets/portal/venus-robe/testimonials/keli-o.jpg" alt="Keli O." width="1068" height="1600" loading="lazy">
-            </div>
-            <blockquote class="p-words-item">
+          <figure class="quote-card quote-card--long reveal">
+            <blockquote>
             <p>I have been deeply honored to receive the power of the Venus Rose Magdalena robe. She has held me during sacred medicine ceremony (personally &amp; professionally), as well as wombyn circles and solo ritual practice. Sometimes I dance, shake, and move within Her sacred frequencies to support my physical body to come into alignment with the Ka body. My Venus Robe has helped me birth universes, and ushered me Home to my Self. I am She and She is me. No more hiding — siStars unite</p>
-              <footer>
-                <cite>Keli O.</cite>
-                <span class="p-words-loc">Colorado</span>
-              </footer>
             </blockquote>
+            <figcaption><img src="../assets/portal/venus-robe/testimonials/keli-o.jpg" width="1068" height="1600" alt="Keli O." loading="lazy"><div>Keli O.<span>Colorado</span></div></figcaption>
           </figure>
-
-          <figure class="p-words-card">
-            <div class="p-words-photo">
-              <img src="../assets/portal/venus-robe/testimonials/keri-lynn-rose.jpg" alt="Keri Lynn Rose" width="1068" height="1600" loading="lazy">
-            </div>
-            <blockquote class="p-words-item">
+          <figure class="quote-card quote-card--long reveal">
+            <blockquote>
             <p>This Venus Robe called me as part of my initiation into my work with the Rose. She called in my journey to change my last name.</p>
             <p>As I embody Rose as my lineage, I have been in deep communion and connection with her. I started making her medicine and holding Rose dietas, to help you commune with her too.</p>
             <p>When Rose calls, she calls. Her medicine is powerful.</p>
@@ -912,31 +933,17 @@
             <p>I love the attention to detail Carolee has put into this sacred garment.</p>
             <p>You have to experience her to know.</p>
             <p>If she calls, say yes to your heart. She knows.</p>
-              <footer>
-                <cite>Keri Lynn Rose</cite>
-                <span class="p-words-loc">Colorado</span>
-              </footer>
             </blockquote>
+            <figcaption><img src="../assets/portal/venus-robe/testimonials/keri-lynn-rose.jpg" width="1068" height="1600" alt="Keri Lynn Rose" loading="lazy"><div>Keri Lynn Rose<span>Colorado</span></div></figcaption>
           </figure>
-
-          <figure class="p-words-card">
-            <div class="p-words-photo">
-              <img src="../assets/portal/venus-robe/testimonials/summer-k.jpg" alt="Summer K." width="800" height="800" loading="lazy">
-            </div>
-            <blockquote class="p-words-item">
+          <figure class="quote-card quote-card--long reveal">
+            <blockquote>
             <p>I bought this robe to use in sacred rituals and initiation ceremonies. I was looking for a specific color, fabric and style and it felt like beautiful alignment when I found the Venus robe. Bringing intentional ritual wear to my ceremonies has added a previously missing element that I can’t imagine being without now. This powerful priestess frequency coded robe has helped me through more than one initiation and will be a central element for many thresholds to come. It is very high quality, comfortable during all kinds of movement and it can be used in hot or cold conditions. I absolutely love it and it goes with me everywhere!</p>
-              <footer>
-                <cite>Summer K.</cite>
-                <span class="p-words-loc">American Fork, UT</span>
-              </footer>
             </blockquote>
+            <figcaption><img src="../assets/portal/venus-robe/testimonials/summer-k.jpg" width="800" height="800" alt="Summer K." loading="lazy"><div>Summer K.<span>American Fork, UT</span></div></figcaption>
           </figure>
-
-          <figure class="p-words-card">
-            <div class="p-words-photo">
-              <img src="../assets/portal/venus-robe/testimonials/megan-p.jpg" alt="Megan P." width="1000" height="1333" loading="lazy">
-            </div>
-            <blockquote class="p-words-item">
+          <figure class="quote-card quote-card--long reveal">
+            <blockquote>
             <p>When I first met Carolee, she was wearing the Anahata robe and I was immediately struck. As someone deeply ruled by Venus, and, whose life and work revolve around love, beauty, devotion, sensuality, and the rose… I felt claimed by it.</p>
             <p>When I learned that Carolee had designed and manufactured these robes herself, and that I could acquire one, I didn’t hesitate to answer the call.</p>
             <p>Since then, this robe has become a sacred part of my ritual life. It holds something ancient. A field. A frequency. Primal feminine codes.</p>
@@ -947,15 +954,13 @@
             <p>Some pieces you wear.<br>
               And some pieces initiate you.<br>
               This one does both.</p>
-              <footer>
-                <cite>Megan P.</cite>
-                <span class="p-words-loc">Colorado</span>
-              </footer>
             </blockquote>
+            <figcaption><img src="../assets/portal/venus-robe/testimonials/megan-p.jpg" width="1000" height="1333" alt="Megan P." loading="lazy"><div>Megan P.<span>Colorado</span></div></figcaption>
           </figure>
         </div>
       </div>
     </section>
+
 
     <!-- OFFER / PRICING -->
     <section class="section white p-offer at-offer">
@@ -1112,133 +1117,7 @@
   </footer>
   <script src="../js/beta.js"></script>
   <script src="../js/portal.js"></script>
-  <script>
-    (function () {
-      var root = document.querySelector("[data-words-slideshow]");
-      if (!root) return;
-      var slides = Array.prototype.slice.call(root.querySelectorAll(".p-words-card"));
-      if (!slides.length) return;
-      var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      var i = 0;
-      var timer = null;
-      var paused = false;
-      var touchX = null;
-      var touchY = null;
-
-      var controls = document.createElement("div");
-      controls.className = "p-words-controls";
-      var prev = document.createElement("button");
-      prev.type = "button";
-      prev.className = "p-words-btn";
-      prev.setAttribute("aria-label", "Previous testimonial");
-      prev.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15.2 5.5 8.5 12l6.7 6.5"/></svg>';
-      var next = document.createElement("button");
-      next.type = "button";
-      next.className = "p-words-btn";
-      next.setAttribute("aria-label", "Next testimonial");
-      next.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8.8 5.5 15.5 12l-6.7 6.5"/></svg>';
-      var dotsWrap = document.createElement("div");
-      dotsWrap.className = "p-words-dots";
-      dotsWrap.setAttribute("role", "tablist");
-      dotsWrap.setAttribute("aria-label", "Choose a testimonial");
-      var dots = slides.map(function (slide, idx) {
-        var name = "";
-        var cite = slide.querySelector("cite");
-        if (cite) name = cite.textContent.trim();
-        var btn = document.createElement("button");
-        btn.type = "button";
-        btn.className = "p-words-dot";
-        btn.setAttribute("aria-label", name ? "Show " + name : "Show testimonial " + (idx + 1));
-        btn.addEventListener("click", function () { show(idx, true); });
-        dotsWrap.appendChild(btn);
-        return btn;
-      });
-      var track = document.createElement("div");
-      track.className = "p-words-track";
-      slides.forEach(function (slide) { track.appendChild(slide); });
-      root.insertBefore(track, root.firstChild);
-      controls.appendChild(prev);
-      controls.appendChild(dotsWrap);
-      controls.appendChild(next);
-      root.appendChild(controls);
-
-      root.setAttribute("role", "region");
-      root.setAttribute("aria-roledescription", "carousel");
-      root.setAttribute("aria-label", "In their words");
-      root.tabIndex = 0;
-
-      function setTrackHeight() {
-        var active = slides[i];
-        if (!active) return;
-        track.style.height = active.offsetHeight + "px";
-      }
-      function show(n, user) {
-        i = (n + slides.length) % slides.length;
-        slides.forEach(function (slide, idx) {
-          var on = idx === i;
-          slide.classList.toggle("is-active", on);
-          slide.setAttribute("aria-hidden", on ? "false" : "true");
-        });
-        dots.forEach(function (dot, idx) {
-          dot.classList.toggle("is-active", idx === i);
-          if (idx === i) dot.setAttribute("aria-current", "true");
-          else dot.removeAttribute("aria-current");
-        });
-        setTrackHeight();
-        if (user) restart();
-      }
-
-      function stop() {
-        if (timer) { clearInterval(timer); timer = null; }
-      }
-      function start() {
-        stop();
-        if (reduce || paused || document.hidden) return;
-        timer = setInterval(function () { show(i + 1, false); }, 7000);
-      }
-      function restart() { if (!paused) start(); }
-
-      prev.addEventListener("click", function () { show(i - 1, true); });
-      next.addEventListener("click", function () { show(i + 1, true); });
-      root.addEventListener("mouseenter", function () { paused = true; stop(); });
-      root.addEventListener("mouseleave", function () { paused = false; start(); });
-      root.addEventListener("focusin", function () { paused = true; stop(); });
-      root.addEventListener("focusout", function (e) {
-        if (!root.contains(e.relatedTarget)) { paused = false; start(); }
-      });
-      root.addEventListener("keydown", function (e) {
-        if (e.key === "ArrowLeft") { e.preventDefault(); show(i - 1, true); }
-        if (e.key === "ArrowRight") { e.preventDefault(); show(i + 1, true); }
-      });
-      root.addEventListener("touchstart", function (e) {
-        if (!e.changedTouches || !e.changedTouches[0]) return;
-        touchX = e.changedTouches[0].clientX;
-        touchY = e.changedTouches[0].clientY;
-        paused = true; stop();
-      }, { passive: true });
-      root.addEventListener("touchend", function (e) {
-        if (touchX == null || !e.changedTouches || !e.changedTouches[0]) { paused = false; start(); return; }
-        var dx = e.changedTouches[0].clientX - touchX;
-        var dy = e.changedTouches[0].clientY - touchY;
-        touchX = touchY = null;
-        if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) show(i + (dx < 0 ? 1 : -1), true);
-        paused = false; start();
-      }, { passive: true });
-      document.addEventListener("visibilitychange", function () {
-        if (document.hidden) stop(); else start();
-      });
-
-      show(0, false);
-      root.classList.add("is-ready");
-      setTrackHeight();
-      window.addEventListener("resize", setTrackHeight);
-      slides.forEach(function (slide) {
-        var img = slide.querySelector("img");
-        if (img && !img.complete) img.addEventListener("load", setTrackHeight);
-      });
-      start();
-    })();
-  </script>
+  
 
   <span id="page-end" hidden></span>
 </body>
