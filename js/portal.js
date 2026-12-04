@@ -36,8 +36,10 @@
       return;
     }
     status.textContent = "Sending...";
-    fetch(action, { method: "POST", body: new FormData(form), mode: "no-cors" })
-      .then(function () {
+    fetch(action, { method: "POST", body: new FormData(form) })
+      .then(function (response) { return response.json(); })
+      .then(function (result) {
+        if (!result || result.success !== true) throw new Error("not saved");
         form.reset();
         status.textContent = "Thank you, your birth details are on their way to me. ✦";
       })
